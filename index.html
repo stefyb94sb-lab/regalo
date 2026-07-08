@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Una sorpresa per te 🎁</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="scene">
+
+<h1>🎁 Una sorpresa per te</h1>
+
+<p>Clicca sul fiocco</p>
+
+<div class="gift-container">
+
+<svg
+id="gift"
+viewBox="0 0 500 500"
+xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+
+<linearGradient id="boxGradient"
+x1="0"
+y1="0"
+x2="0"
+y2="1">
+
+<stop offset="0%"
+stop-color="#FFF8EC"/>
+
+<stop offset="100%"
+stop-color="#E8CFA2"/>
+
+</linearGradient>
+
+<linearGradient id="lidGradient"
+x1="0"
+y1="0"
+x2="0"
+y2="1">
+
+<stop offset="0%"
+stop-color="#FFFDF8"/>
+
+<stop offset="100%"
+stop-color="#EFD6A9"/>
+
+</linearGradient>
+
+<filter id="shadow">
+
+<feDropShadow
+dx="0"
+dy="10"
+stdDeviation="10"
+flood-opacity=".25"/>
+
+</filter>
+
+</defs>
+
+<!-- ombra -->
+
+<ellipse
+
+cx="250"
+
+cy="405"
+
+rx="125"
+
+ry="25"
+
+fill="rgba(0,0,0,.18)"
+
+class="shadow"/>
+
+<!-- corpo -->
+
+<g id="box" filter="url(#shadow)">
+
+<rect
+
+x="130"
+
+y="180"
+
+width="240"
+
+height="180"
+
+rx="10"
+
+fill="url(#boxGradient)"/>
+
+<!-- lato destro -->
+
+<polygon
+
+points="370,180 395,165 395,345 370,360"
+
+fill="#d7b885"/>
+
+<!-- lato superiore -->
+
+<polygon
+
+points="130,180 155,165 395,165 370,180"
+
+fill="#fff7e8"/>
+
+<!-- nastro verticale -->
+
+<rect
+
+x="236"
+
+y="180"
+
+width="28"
+
+height="180"
+
+fill="#c91d35"/>
+
+<!-- nastro orizzontale -->
+
+<rect
+
+x="130"
+
+y="245"
+
+width="240"
+
+height="28"
+
+fill="#c91d35"/>
+
+</g>
+
+<!-- coperchio -->
+
+<g id="lid">
+
+<rect
+
+x="118"
+
+y="145"
+
+width="264"
+
+height="45"
+
+rx="10"
+
+fill="url(#lidGradient)"/>
+
+<polygon
+
+points="382,145 405,132 405,177 382,190"
+
+fill="#d7b885"/>
+
+<polygon
+
+points="118,145 141,132 405,132 382,145"
+
+fill="#fffdf7"/>
+
+</g>
+
+<!-- fiocco -->
+
+<g id="bow">
+
+<ellipse
+
+cx="225"
+
+cy="132"
+
+rx="22"
+
+ry="14"
+
+fill="#d81f38"
+
+transform="rotate(-28 225 132)"/>
+
+<ellipse
+
+cx="275"
+
+cy="132"
+
+rx="22"
+
+ry="14"
+
+fill="#d81f38"
+
+transform="rotate(28 275 132)"/>
+
+<circle
+
+cx="250"
+
+cy="132"
+
+r="11"
+
+fill="#b51229"/>
+
+</g>
+
+</svg>
+
+<div id="confetti"></div>
+
+<div
+class="message"
+id="message">
+
+🎉 Buona lettura!
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

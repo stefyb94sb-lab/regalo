@@ -1,0 +1,338 @@
+/* ======================================================
+   RESET
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+    overflow:hidden;
+
+    background:#eef2f8;
+
+}
+
+
+/* ======================================================
+   SFONDO
+====================================================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,
+    #ffffff 0%,
+    #f6f8fc 35%,
+    #e3ebf5 100%);
+
+}
+
+
+/* ======================================================
+   CONTENITORE
+====================================================== */
+
+.scene{
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+/* ======================================================
+   TITOLI
+====================================================== */
+
+h1{
+
+    font-size:42px;
+
+    color:#444;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+p{
+
+    color:#7a7a7a;
+
+    font-size:20px;
+
+    margin-bottom:50px;
+
+}
+
+
+/* ======================================================
+   CONTENITORE REGALO
+====================================================== */
+
+.gift-container{
+
+    position:relative;
+
+    width:430px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+/* ======================================================
+   SVG
+====================================================== */
+
+#gift{
+
+    width:100%;
+
+    overflow:visible;
+
+    cursor:default;
+
+    filter:
+    drop-shadow(0 30px 45px rgba(0,0,0,.18));
+
+    animation:
+    floating 3.8s ease-in-out infinite;
+
+}
+
+
+/* ======================================================
+   EFFETTO GALLEGGIAMENTO
+====================================================== */
+
+@keyframes floating{
+
+0%{
+
+transform:
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+translateY(-8px);
+
+}
+
+100%{
+
+transform:
+translateY(0px);
+
+}
+
+}
+
+
+/* ======================================================
+   FIOCCO
+====================================================== */
+
+#bow{
+
+    cursor:pointer;
+
+    transform-origin:center;
+
+    transition:
+
+    transform .35s,
+
+    filter .35s;
+
+}
+
+
+/* passaggio del mouse */
+
+#bow:hover{
+
+    transform:
+    scale(1.08);
+
+    filter:
+
+    drop-shadow(0 0 12px rgba(255,80,80,.45));
+
+}
+
+
+/* ======================================================
+   COPERCHIO
+====================================================== */
+
+#lid{
+
+    transform-origin:
+
+    250px 188px;
+
+    transition:
+
+    transform 1.2s cubic-bezier(.25,.9,.25,1);
+
+}
+
+
+/* classe aggiunta da JS */
+
+#lid.open{
+
+    transform:
+
+    rotate(-18deg)
+
+    translateY(-55px);
+
+}
+
+
+/* ======================================================
+   CORPO SCATOLA
+====================================================== */
+
+#box{
+
+    transition:
+
+    transform .5s;
+
+}
+
+
+/* piccolo saltino */
+
+#box.jump{
+
+    transform:
+
+    translateY(-10px);
+
+}
+
+
+/* ======================================================
+   MESSAGGIO
+====================================================== */
+
+.message{
+
+    position:absolute;
+
+    width:100%;
+
+    text-align:center;
+
+    bottom:-40px;
+
+    opacity:0;
+
+    transform:
+
+    translateY(15px);
+
+    transition:
+
+    all .8s;
+
+    color:#c91d35;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.message.show{
+
+    opacity:1;
+
+    transform:
+
+    translateY(0);
+
+}
+
+
+/* ======================================================
+   CORIANDOLI
+====================================================== */
+
+#confetti{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+}
+
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media(max-width:700px){
+
+h1{
+
+font-size:30px;
+
+}
+
+p{
+
+font-size:17px;
+
+margin-bottom:35px;
+
+}
+
+.gift-container{
+
+width:300px;
+
+}
+
+.message{
+
+font-size:24px;
+
+}
+
+}
